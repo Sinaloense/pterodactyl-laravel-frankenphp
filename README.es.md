@@ -19,7 +19,7 @@ Este repositorio provee lo necesario para correr FrankenPHP como parte de un ser
 - trusted_proxies integrado.
 - Versión de FrankenPHP: `1.13`.
 - Versión de Caddy: `2.11`.
-- Versiónes de PHP: `8.5, 8.4, 8.3`.
+- Versiónes de PHP: `8.6, 8.5, 8.4, 8.3`.
 
 ## Requisitos:
 

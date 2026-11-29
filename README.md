@@ -20,7 +20,7 @@ This repository provides what is needed to run FrankenPHP as part of a Pterodact
 - Integrated `trusted_proxies`.
 - FrankenPHP version: `1.13`.
 - Caddy version: `2.11`.
-- PHP versions: `8.5, 8.4, 8.3`.
+- PHP versions: `8.6, 8.5, 8.4, 8.3`.
 
 ## Requirements
 
