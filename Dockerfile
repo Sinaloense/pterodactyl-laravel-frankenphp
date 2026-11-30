@@ -1,4 +1,4 @@
-ARG PHP_VERSION=8.5
+ARG PHP_VERSION=8.6
 
 FROM dunglas/frankenphp:php${PHP_VERSION}-trixie
 
@@ -8,8 +8,8 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update && apt-get install --no-install-recommends -y \
     wget zip unzip git jpegoptim optipng pngquant gifsicle libavif-bin ghostscript \
-    && install-php-extensions bcmath exif gd gmp imagick intl maxminddb memcached mongodb mysqli pdo_mysql pgsql soap sockets zip \
-    && install-php-extensions pcntl \
+    && install-php-extensions bcmath exif gd gmp intl mysqli pdo_mysql pgsql soap sockets zip \
+    imagick maxminddb memcached mongodb pcntl redis \
     && curl -fsSL https://deb.nodesource.com/setup_24.x | bash - \
     && apt-get install -y nodejs && npm install -g svgo \
     && wget -q -O /tmp/composer.phar https://getcomposer.org/download/latest-stable/composer.phar \
